@@ -15,6 +15,11 @@ variable "cloud-run-1_service_name" {
   description = "The name of the Cloud Run service to create"
   type = string
 }
+variable "cloud-run-1_ingress" {
+  description = "Ingress setting for the Cloud Run service"
+  type        = string
+  default     = "INGRESS_TRAFFIC_INTERNAL_LOAD_BALANCER"
+}
 variable "cloud-run-1_containers" {
   description = "Container images for the service"
   type = list(object({
