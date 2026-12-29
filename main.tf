@@ -9,6 +9,7 @@ module "cloud-run-1" {
   location                      = var.cloud-run-1_location
   service_name                  = var.cloud-run-1_service_name
   containers                    = var.cloud-run-1_containers
+  ingress                       = var.cloud-run-1_ingress
   gpu_zonal_redundancy_disabled = false
   vpc_access = {
     egress = "PRIVATE_RANGES_ONLY"
